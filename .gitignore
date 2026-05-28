@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Generated images (optional: remove if you want to track them)
+input_*.png
+
+# macOS
+.DS_Store
+
+# Streamlit
+.streamlit/
